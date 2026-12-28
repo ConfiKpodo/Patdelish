@@ -18,6 +18,7 @@
       <a href="#home">Home</a>
       <a href="#contact">Contact Us</a>
     </nav>
+    <div class="progress" aria-hidden="true"></div>
   </header>
 
   <main>
@@ -43,6 +44,12 @@
       </ul>
       <div class="controls">
         <p class="pitch">Bulk orders and contracts for your occasion. <a href="#quote">Get a quote</a></p>
+        <div class="dots">
+          <button type="button" aria-label="Show samosa"></button>
+          <button type="button" aria-label="Show sobolo"></button>
+          <button type="button" aria-label="Show fruit juice"></button>
+          <button type="button" aria-label="Show pastries"></button>
+        </div>
         <button type="button" class="prev" aria-label="Previous slide">&#8249;</button>
         <button type="button" class="pause">Pause</button>
         <button type="button" class="next" aria-label="Next slide">&#8250;</button>
@@ -50,7 +57,7 @@
     </section>
 
     <section class="product" id="samosa" aria-labelledby="samosa-title">
-      <img src="images/samosa.jpg" alt="Golden fried samosas in a bowl" loading="lazy">
+      <div class="photo"><img src="images/samosa.jpg" alt="Golden fried samosas in a bowl" loading="lazy"></div>
       <div class="product-text">
         <h2 id="samosa-title">Samosa</h2>
         <p>Golden, crispy pastry triangles with a savoury filling. Easy to serve on trays at parties, weddings and meetings.</p>
@@ -61,7 +68,7 @@
     </section>
 
     <section class="product" id="sobolo" aria-labelledby="sobolo-title">
-      <img src="images/sobolo.jpg" alt="Glass of deep red sobolo on a table" loading="lazy">
+      <div class="photo"><img src="images/sobolo.jpg" alt="Glass of deep red sobolo on a table" loading="lazy"></div>
       <div class="product-text">
         <h2 id="sobolo-title">Sobolo</h2>
         <p>Chilled hibiscus drink with a deep red colour and a sweet, tangy taste. At parties and other occasions, we serve it to your guests in calabashes.</p>
@@ -72,7 +79,7 @@
     </section>
 
     <section class="product" id="juice" aria-labelledby="juice-title">
-      <img src="images/juice.jpg" alt="Jugs of fresh fruit juice surrounded by oranges and other fruit" loading="lazy">
+      <div class="photo"><img src="images/juice.jpg" alt="Jugs of fresh fruit juice surrounded by oranges and other fruit" loading="lazy"></div>
       <div class="product-text">
         <h2 id="juice-title">Fruit Juice</h2>
         <p>Fresh fruit, blended and served cold. Tell us which fruits you would like for your event.</p>
@@ -83,7 +90,7 @@
     </section>
 
     <section class="product" id="pastries" aria-labelledby="pastries-title">
-      <img src="images/pastries.jpg" alt="Freshly baked croissants on a tray" loading="lazy">
+      <div class="photo"><img src="images/pastries.jpg" alt="Freshly baked croissants on a tray" loading="lazy"></div>
       <div class="product-text">
         <h2 id="pastries-title">Pastries</h2>
         <p>Soft, buttery and freshly baked. For breakfast meetings, church programmes and celebrations.</p>
